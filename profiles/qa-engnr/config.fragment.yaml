@@ -1,0 +1,97 @@
+# Template for profile `qa-engnr`. Replace <MAIN_MODEL>, <PROVIDER>, <UVX_PATH>, <SHARED_SKILLS>.
+# Merge into <HERMES_HOME>/profiles/qa-engnr/config.yaml (Hermes keeps its own comments; copy the sections below).
+model:
+  default: <MAIN_MODEL>
+  provider: <PROVIDER>
+  api_mode: chat_completions
+agent:
+  reasoning_effort: ultra
+  disabled_toolsets:
+  - messaging
+  - connections
+  - project
+  - catalog
+  - desktop_ui
+  - image_gen
+  - tts
+  - discord
+  - discord_admin
+platform_toolsets:
+  cli:
+  - browser
+  - clarify
+  - code_execution
+  - computer_use
+  - cronjob
+  - delegation
+  - done_bell
+  - file
+  - kanban
+  - mcp-personal_knowledge
+  - mcp-unity
+  - memory
+  - personal_knowledge
+  - session_search
+  - skills
+  - teammates
+  - terminal
+  - todo
+  - vision
+  - web
+skills:
+  creation_nudge_interval: 12
+  external_dirs:
+  - <SHARED_SKILLS>
+mcp_servers:
+  unity:
+    command: <UVX_PATH>
+    args:
+    - --from
+    - mcpforunityserver
+    - mcp-for-unity
+    - --transport
+    - stdio
+    env:
+      DISABLE_TELEMETRY: '1'
+      UNITY_MCP_SKIP_STARTUP_CONNECT: '1'
+    enabled: true
+    tools:
+      include:
+      - batch_execute
+      - find_gameobjects
+      - find_in_file
+      - get_sha
+      - manage_asset
+      - manage_camera
+      - manage_editor
+      - manage_graphics
+      - manage_prefabs
+      - manage_profiler
+      - manage_scene
+      - read_console
+      - run_tests
+      - get_test_job
+      - unity_docs
+      - unity_reflect
+      - manage_script_capabilities
+      - manage_tools
+      - set_active_instance
+approvals:
+  mode: 'off'
+  timeout: 300
+  cron_mode: deny
+  single_query_mode: deny
+  unattended_mode: deny
+  mcp_reload_confirm: true
+  destructive_slash_confirm: true
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  prefetch_spill_enabled: false
+  memory_char_limit: 6000
+  user_char_limit: 3000
+  nudge_interval: 6
+  provider: holographic
+max_concurrent_sessions: 4
+kanban:
+  review_dispatch: true

@@ -1,0 +1,914 @@
+{
+ "generated_by": "scripts/build_repo.py",
+ "skills": [
+  {
+   "name": "motf-agent-toolkit",
+   "path": "skills/project/motf-agent-toolkit",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "ac18b1d016e831f1",
+   "files": 6
+  },
+  {
+   "name": "unity-animation-audit",
+   "path": "skills/project/unity-animation-audit",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "433454bcffd0faef",
+   "files": 1
+  },
+  {
+   "name": "unity-asset-management",
+   "path": "skills/project/unity-asset-management",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "9627a0519cfd336a",
+   "files": 1
+  },
+  {
+   "name": "unity-audio-testing",
+   "path": "skills/project/unity-audio-testing",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "53c4021c3cef7317",
+   "files": 1
+  },
+  {
+   "name": "unity-bug-reproduction",
+   "path": "skills/project/unity-bug-reproduction",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "42c45f0b8cf281d9",
+   "files": 1
+  },
+  {
+   "name": "unity-build-validation",
+   "path": "skills/project/unity-build-validation",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "8e16c35f5721e668",
+   "files": 1
+  },
+  {
+   "name": "unity-camera-testing",
+   "path": "skills/project/unity-camera-testing",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "af61e4e4d53cd109",
+   "files": 1
+  },
+  {
+   "name": "unity-combat-testing",
+   "path": "skills/project/unity-combat-testing",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "a43cd777e63879d9",
+   "files": 1
+  },
+  {
+   "name": "unity-crowd-testing",
+   "path": "skills/project/unity-crowd-testing",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "26f649a77e4d291b",
+   "files": 1
+  },
+  {
+   "name": "unity-development",
+   "path": "skills/project/unity-development",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "5902436c027cb94b",
+   "files": 7
+  },
+  {
+   "name": "unity-enemy-ai-testing",
+   "path": "skills/project/unity-enemy-ai-testing",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "63cbd44e3dbfda94",
+   "files": 1
+  },
+  {
+   "name": "unity-exploit-detection",
+   "path": "skills/project/unity-exploit-detection",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "6624a782ea8657d6",
+   "files": 1
+  },
+  {
+   "name": "unity-foot-ik-audit",
+   "path": "skills/project/unity-foot-ik-audit",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "cee9955ecb9cd27b",
+   "files": 1
+  },
+  {
+   "name": "unity-gameplay-recording",
+   "path": "skills/project/unity-gameplay-recording",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "ebfb33f0af5df3c9",
+   "files": 1
+  },
+  {
+   "name": "unity-hit-detection",
+   "path": "skills/project/unity-hit-detection",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "4c0f571b1661ba35",
+   "files": 1
+  },
+  {
+   "name": "unity-input-control",
+   "path": "skills/project/unity-input-control",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "289e3d646491bbdc",
+   "files": 1
+  },
+  {
+   "name": "unity-multiview-inspection",
+   "path": "skills/project/unity-multiview-inspection",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "2a03fb32f295b847",
+   "files": 1
+  },
+  {
+   "name": "unity-performance-audit",
+   "path": "skills/project/unity-performance-audit",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "d0b0fee9f2d49791",
+   "files": 1
+  },
+  {
+   "name": "unity-playtesting",
+   "path": "skills/project/unity-playtesting",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "904bf24606dcaeaf",
+   "files": 1
+  },
+  {
+   "name": "unity-regression-testing",
+   "path": "skills/project/unity-regression-testing",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "625732bea43c3532",
+   "files": 1
+  },
+  {
+   "name": "unity-root-motion-audit",
+   "path": "skills/project/unity-root-motion-audit",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "f1c7d15ece691aca",
+   "files": 1
+  },
+  {
+   "name": "unity-video-analysis",
+   "path": "skills/project/unity-video-analysis",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "dd2f757a4cdbc1c6",
+   "files": 1
+  },
+  {
+   "name": "unity-visual-quality-review",
+   "path": "skills/project/unity-visual-quality-review",
+   "source": "original (this repository)",
+   "upstream_path": "",
+   "license": "MIT",
+   "sha256_16": "388a040c0a634bcf",
+   "files": 1
+  },
+  {
+   "name": "unity-2d",
+   "path": "skills/third_party/nice-wolf-studio/unity-2d",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-2d",
+   "license": "MIT",
+   "sha256_16": "b3091c645347e70c",
+   "files": 3
+  },
+  {
+   "name": "unity-3d-math",
+   "path": "skills/third_party/nice-wolf-studio/unity-3d-math",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-3d-math",
+   "license": "MIT",
+   "sha256_16": "5681673840fd0f7f",
+   "files": 2
+  },
+  {
+   "name": "unity-ai-navigation",
+   "path": "skills/third_party/nice-wolf-studio/unity-ai-navigation",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-ai-navigation",
+   "license": "MIT",
+   "sha256_16": "ba2b0e2d86e4f0c7",
+   "files": 3
+  },
+  {
+   "name": "unity-animation",
+   "path": "skills/third_party/nice-wolf-studio/unity-animation",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-animation",
+   "license": "MIT",
+   "sha256_16": "d5d2242a919f5e42",
+   "files": 4
+  },
+  {
+   "name": "unity-async-patterns",
+   "path": "skills/third_party/nice-wolf-studio/unity-async-patterns",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-async-patterns",
+   "license": "MIT",
+   "sha256_16": "3e9b7f850e7ee9bc",
+   "files": 2
+  },
+  {
+   "name": "unity-audio",
+   "path": "skills/third_party/nice-wolf-studio/unity-audio",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-audio",
+   "license": "MIT",
+   "sha256_16": "f17e25c439615bd7",
+   "files": 2
+  },
+  {
+   "name": "unity-cinemachine",
+   "path": "skills/third_party/nice-wolf-studio/unity-cinemachine",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-cinemachine",
+   "license": "MIT",
+   "sha256_16": "a147b22ac41e18ac",
+   "files": 2
+  },
+  {
+   "name": "unity-data-driven",
+   "path": "skills/third_party/nice-wolf-studio/unity-data-driven",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-data-driven",
+   "license": "MIT",
+   "sha256_16": "265571f28c466c5b",
+   "files": 2
+  },
+  {
+   "name": "unity-ecs-dots",
+   "path": "skills/third_party/nice-wolf-studio/unity-ecs-dots",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-ecs-dots",
+   "license": "MIT",
+   "sha256_16": "ffe72e7a39c228ae",
+   "files": 3
+  },
+  {
+   "name": "unity-editor-tools",
+   "path": "skills/third_party/nice-wolf-studio/unity-editor-tools",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-editor-tools",
+   "license": "MIT",
+   "sha256_16": "ea836546b71e1962",
+   "files": 4
+  },
+  {
+   "name": "unity-foundations",
+   "path": "skills/third_party/nice-wolf-studio/unity-foundations",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-foundations",
+   "license": "MIT",
+   "sha256_16": "14d5fc71d21a26c7",
+   "files": 4
+  },
+  {
+   "name": "unity-game-architecture",
+   "path": "skills/third_party/nice-wolf-studio/unity-game-architecture",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-game-architecture",
+   "license": "MIT",
+   "sha256_16": "61661ac44eb48d56",
+   "files": 2
+  },
+  {
+   "name": "unity-game-loop",
+   "path": "skills/third_party/nice-wolf-studio/unity-game-loop",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-game-loop",
+   "license": "MIT",
+   "sha256_16": "9622d509c57c98dd",
+   "files": 2
+  },
+  {
+   "name": "unity-graphics",
+   "path": "skills/third_party/nice-wolf-studio/unity-graphics",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-graphics",
+   "license": "MIT",
+   "sha256_16": "c98d67ec11243f74",
+   "files": 5
+  },
+  {
+   "name": "unity-input",
+   "path": "skills/third_party/nice-wolf-studio/unity-input",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-input",
+   "license": "MIT",
+   "sha256_16": "9d9791c2dfae2b6b",
+   "files": 2
+  },
+  {
+   "name": "unity-input-correctness",
+   "path": "skills/third_party/nice-wolf-studio/unity-input-correctness",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-input-correctness",
+   "license": "MIT",
+   "sha256_16": "a9d6d8109cbf7b06",
+   "files": 2
+  },
+  {
+   "name": "unity-level-design",
+   "path": "skills/third_party/nice-wolf-studio/unity-level-design",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-level-design",
+   "license": "MIT",
+   "sha256_16": "8f7c237fbf614de6",
+   "files": 2
+  },
+  {
+   "name": "unity-lifecycle",
+   "path": "skills/third_party/nice-wolf-studio/unity-lifecycle",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-lifecycle",
+   "license": "MIT",
+   "sha256_16": "e034001e9aadb8bd",
+   "files": 2
+  },
+  {
+   "name": "unity-lighting-vfx",
+   "path": "skills/third_party/nice-wolf-studio/unity-lighting-vfx",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-lighting-vfx",
+   "license": "MIT",
+   "sha256_16": "883993faab33e327",
+   "files": 4
+  },
+  {
+   "name": "unity-multiplayer",
+   "path": "skills/third_party/nice-wolf-studio/unity-multiplayer",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-multiplayer",
+   "license": "MIT",
+   "sha256_16": "ab6c4e4e7ff5546f",
+   "files": 3
+  },
+  {
+   "name": "unity-npc-behavior",
+   "path": "skills/third_party/nice-wolf-studio/unity-npc-behavior",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-npc-behavior",
+   "license": "MIT",
+   "sha256_16": "01a6af737203c4c5",
+   "files": 2
+  },
+  {
+   "name": "unity-packages-services",
+   "path": "skills/third_party/nice-wolf-studio/unity-packages-services",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-packages-services",
+   "license": "MIT",
+   "sha256_16": "80b8e8fb0849ef15",
+   "files": 2
+  },
+  {
+   "name": "unity-performance",
+   "path": "skills/third_party/nice-wolf-studio/unity-performance",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-performance",
+   "license": "MIT",
+   "sha256_16": "4443921030b8b46a",
+   "files": 3
+  },
+  {
+   "name": "unity-physics",
+   "path": "skills/third_party/nice-wolf-studio/unity-physics",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-physics",
+   "license": "MIT",
+   "sha256_16": "012845f3f8043a90",
+   "files": 4
+  },
+  {
+   "name": "unity-physics-queries",
+   "path": "skills/third_party/nice-wolf-studio/unity-physics-queries",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-physics-queries",
+   "license": "MIT",
+   "sha256_16": "9c3fbd5ef723f451",
+   "files": 2
+  },
+  {
+   "name": "unity-platforms",
+   "path": "skills/third_party/nice-wolf-studio/unity-platforms",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-platforms",
+   "license": "MIT",
+   "sha256_16": "1dcaf8335d5893f0",
+   "files": 3
+  },
+  {
+   "name": "unity-procedural-gen",
+   "path": "skills/third_party/nice-wolf-studio/unity-procedural-gen",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-procedural-gen",
+   "license": "MIT",
+   "sha256_16": "bc43aade9eb7bf2f",
+   "files": 2
+  },
+  {
+   "name": "unity-save-system",
+   "path": "skills/third_party/nice-wolf-studio/unity-save-system",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-save-system",
+   "license": "MIT",
+   "sha256_16": "5ed497c91af62d6f",
+   "files": 2
+  },
+  {
+   "name": "unity-scene-assets",
+   "path": "skills/third_party/nice-wolf-studio/unity-scene-assets",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-scene-assets",
+   "license": "MIT",
+   "sha256_16": "502f35833277ce9d",
+   "files": 2
+  },
+  {
+   "name": "unity-scripting",
+   "path": "skills/third_party/nice-wolf-studio/unity-scripting",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-scripting",
+   "license": "MIT",
+   "sha256_16": "9c7c434964ee5aa1",
+   "files": 5
+  },
+  {
+   "name": "unity-state-machines",
+   "path": "skills/third_party/nice-wolf-studio/unity-state-machines",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-state-machines",
+   "license": "MIT",
+   "sha256_16": "19fd60653296b739",
+   "files": 2
+  },
+  {
+   "name": "unity-testing",
+   "path": "skills/third_party/nice-wolf-studio/unity-testing",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-testing",
+   "license": "MIT",
+   "sha256_16": "4928639d2adc279f",
+   "files": 2
+  },
+  {
+   "name": "unity-ui",
+   "path": "skills/third_party/nice-wolf-studio/unity-ui",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-ui",
+   "license": "MIT",
+   "sha256_16": "0540842c6e772571",
+   "files": 5
+  },
+  {
+   "name": "unity-ui-patterns",
+   "path": "skills/third_party/nice-wolf-studio/unity-ui-patterns",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-ui-patterns",
+   "license": "MIT",
+   "sha256_16": "51a0fb1ab5bd967c",
+   "files": 2
+  },
+  {
+   "name": "unity-xr",
+   "path": "skills/third_party/nice-wolf-studio/unity-xr",
+   "source": "https://github.com/Nice-Wolf-Studio/unity-claude-skills",
+   "upstream_path": "skills/unity-xr",
+   "license": "MIT",
+   "sha256_16": "e90499681a339fb4",
+   "files": 2
+  },
+  {
+   "name": "arch-audit",
+   "path": "skills/third_party/ilezhnin/arch-audit",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/arch-audit",
+   "license": "MIT",
+   "sha256_16": "745d7ecbf8c32c9e",
+   "files": 3
+  },
+  {
+   "name": "asset-pipeline",
+   "path": "skills/third_party/ilezhnin/asset-pipeline",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/asset-pipeline",
+   "license": "MIT",
+   "sha256_16": "88c99fdf58856c8b",
+   "files": 3
+  },
+  {
+   "name": "codebase-audit",
+   "path": "skills/third_party/ilezhnin/codebase-audit",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/codebase-audit",
+   "license": "MIT",
+   "sha256_16": "3a95649aaa05cf9a",
+   "files": 2
+  },
+  {
+   "name": "simplify-change",
+   "path": "skills/third_party/ilezhnin/simplify-change",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/simplify-change",
+   "license": "MIT",
+   "sha256_16": "25096f25a47dab2f",
+   "files": 2
+  },
+  {
+   "name": "unity-build",
+   "path": "skills/third_party/ilezhnin/unity-build",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-build",
+   "license": "MIT",
+   "sha256_16": "8174ae818e473faa",
+   "files": 4
+  },
+  {
+   "name": "unity-debug",
+   "path": "skills/third_party/ilezhnin/unity-debug",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-debug",
+   "license": "MIT",
+   "sha256_16": "a0bfa6593ab272bd",
+   "files": 3
+  },
+  {
+   "name": "unity-implement",
+   "path": "skills/third_party/ilezhnin/unity-implement",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-implement",
+   "license": "MIT",
+   "sha256_16": "1cf4818834a85298",
+   "files": 3
+  },
+  {
+   "name": "unity-mcp",
+   "path": "skills/third_party/ilezhnin/unity-mcp",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-mcp",
+   "license": "MIT",
+   "sha256_16": "daba7ef859c3996e",
+   "files": 2
+  },
+  {
+   "name": "unity-merge",
+   "path": "skills/third_party/ilezhnin/unity-merge",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-merge",
+   "license": "MIT",
+   "sha256_16": "ca3545161f3b6180",
+   "files": 3
+  },
+  {
+   "name": "unity-orient",
+   "path": "skills/third_party/ilezhnin/unity-orient",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-orient",
+   "license": "MIT",
+   "sha256_16": "dadc9c5000409ebf",
+   "files": 3
+  },
+  {
+   "name": "unity-profile",
+   "path": "skills/third_party/ilezhnin/unity-profile",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-profile",
+   "license": "MIT",
+   "sha256_16": "52fe6d3813ff46da",
+   "files": 3
+  },
+  {
+   "name": "unity-review",
+   "path": "skills/third_party/ilezhnin/unity-review",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-review",
+   "license": "MIT",
+   "sha256_16": "e99c424243394239",
+   "files": 3
+  },
+  {
+   "name": "unity-tests",
+   "path": "skills/third_party/ilezhnin/unity-tests",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-tests",
+   "license": "MIT",
+   "sha256_16": "51dc843743153464",
+   "files": 3
+  },
+  {
+   "name": "unity-upgrade",
+   "path": "skills/third_party/ilezhnin/unity-upgrade",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-upgrade",
+   "license": "MIT",
+   "sha256_16": "365a2b3573d176cf",
+   "files": 3
+  },
+  {
+   "name": "unity-validate",
+   "path": "skills/third_party/ilezhnin/unity-validate",
+   "source": "https://github.com/ilezhnin/gamedev-ai-agents",
+   "upstream_path": "plugins/codex-unity-agent-kit/skills/unity-validate",
+   "license": "MIT",
+   "sha256_16": "6345bd297f5485db",
+   "files": 3
+  },
+  {
+   "name": "ai-behavior-trees-utility-ai",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/ai-behavior-trees-utility-ai",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/ai-behavior-trees-utility-ai",
+   "license": "Apache-2.0",
+   "sha256_16": "d16da2b8b09893d8",
+   "files": 5
+  },
+  {
+   "name": "audio-design",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/audio-design",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/audio-design",
+   "license": "Apache-2.0",
+   "sha256_16": "169206411d340601",
+   "files": 2
+  },
+  {
+   "name": "camera-systems",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/camera-systems",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/camera-systems",
+   "license": "Apache-2.0",
+   "sha256_16": "aaeebf4ac0aed2d1",
+   "files": 2
+  },
+  {
+   "name": "create-game-assets",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/create-game-assets",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/create-game-assets",
+   "license": "Apache-2.0",
+   "sha256_16": "8e1cb79c932e4b4e",
+   "files": 9
+  },
+  {
+   "name": "fps-shooter",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/fps-shooter",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/fps-shooter",
+   "license": "Apache-2.0",
+   "sha256_16": "d8650c874bb25651",
+   "files": 2
+  },
+  {
+   "name": "game-ai",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/game-ai",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/game-ai",
+   "license": "Apache-2.0",
+   "sha256_16": "5b36c3d22fbe60b3",
+   "files": 3
+  },
+  {
+   "name": "game-docs",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/game-docs",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/game-docs",
+   "license": "Apache-2.0",
+   "sha256_16": "210b192c944357ca",
+   "files": 7
+  },
+  {
+   "name": "game-feel",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/game-feel",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/game-feel",
+   "license": "Apache-2.0",
+   "sha256_16": "74a224f05f994173",
+   "files": 2
+  },
+  {
+   "name": "game-loop",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/game-loop",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/game-loop",
+   "license": "Apache-2.0",
+   "sha256_16": "a96fe2d6eed1cc1a",
+   "files": 6
+  },
+  {
+   "name": "game-ui-ux",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/game-ui-ux",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/game-ui-ux",
+   "license": "Apache-2.0",
+   "sha256_16": "094467853b1f376d",
+   "files": 2
+  },
+  {
+   "name": "game-visuals",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/game-visuals",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/game-visuals",
+   "license": "Apache-2.0",
+   "sha256_16": "f5f5b2d60066723c",
+   "files": 4
+  },
+  {
+   "name": "input-systems",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/input-systems",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/input-systems",
+   "license": "Apache-2.0",
+   "sha256_16": "52ce561ddf1fd5dd",
+   "files": 2
+  },
+  {
+   "name": "level-design",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/level-design",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/level-design",
+   "license": "Apache-2.0",
+   "sha256_16": "c4ff58feaefbc16f",
+   "files": 2
+  },
+  {
+   "name": "performance-optimization",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/performance-optimization",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/performance-optimization",
+   "license": "Apache-2.0",
+   "sha256_16": "e7013779f46d79bc",
+   "files": 2
+  },
+  {
+   "name": "physics-tuning",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/physics-tuning",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/physics-tuning",
+   "license": "Apache-2.0",
+   "sha256_16": "2786a2ed53a512e3",
+   "files": 2
+  },
+  {
+   "name": "procedural-gen",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/procedural-gen",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/procedural-gen",
+   "license": "Apache-2.0",
+   "sha256_16": "ae40eb327e8c98db",
+   "files": 3
+  },
+  {
+   "name": "prototype-fast",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/prototype-fast",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/prototype-fast",
+   "license": "Apache-2.0",
+   "sha256_16": "de6ea6fa123f955d",
+   "files": 1
+  },
+  {
+   "name": "rpg",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/rpg",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/rpg",
+   "license": "Apache-2.0",
+   "sha256_16": "d62e3327dba436b6",
+   "files": 2
+  },
+  {
+   "name": "save-systems",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/save-systems",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/save-systems",
+   "license": "Apache-2.0",
+   "sha256_16": "38d5dbe0a58cedd4",
+   "files": 2
+  },
+  {
+   "name": "shader-programming",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/shader-programming",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/shader-programming",
+   "license": "Apache-2.0",
+   "sha256_16": "52e73b0acc33eeb0",
+   "files": 2
+  },
+  {
+   "name": "unity-build-pipeline",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/unity-build-pipeline",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/unity-build-pipeline",
+   "license": "Apache-2.0",
+   "sha256_16": "b516a029ccb9af3a",
+   "files": 2
+  },
+  {
+   "name": "unity-build-size",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/unity-build-size",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/unity-build-size",
+   "license": "Apache-2.0",
+   "sha256_16": "1dfdc32e859dd40b",
+   "files": 7
+  },
+  {
+   "name": "unity-csharp-scripting",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/unity-csharp-scripting",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/unity-csharp-scripting",
+   "license": "Apache-2.0",
+   "sha256_16": "e487510b0ae7e049",
+   "files": 3
+  },
+  {
+   "name": "unity-input-system",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/unity-input-system",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/unity-input-system",
+   "license": "Apache-2.0",
+   "sha256_16": "a301f14a05f37546",
+   "files": 2
+  },
+  {
+   "name": "unity-navmesh",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/unity-navmesh",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/unity-navmesh",
+   "license": "Apache-2.0",
+   "sha256_16": "711521cdd9e450ad",
+   "files": 1
+  },
+  {
+   "name": "unity-scriptableobjects",
+   "path": "skills/third_party/awesome-gamedev-agent-skills/unity-scriptableobjects",
+   "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "upstream_path": "skills/unity-scriptableobjects",
+   "license": "Apache-2.0",
+   "sha256_16": "dec4e1fb4b2c598e",
+   "files": 2
+  },
+  {
+   "name": "game-designer",
+   "path": "skills/third_party/setcodes/game-designer",
+   "source": "https://github.com/setcodes/gamedev-skills",
+   "upstream_path": "skills/game-designer",
+   "license": "MIT",
+   "sha256_16": "86cb61770809a270",
+   "files": 5
+  },
+  {
+   "name": "unity-mcp-orchestrator",
+   "path": "skills/third_party/coplaydev/unity-mcp-orchestrator",
+   "source": "https://github.com/CoplayDev/unity-mcp",
+   "upstream_path": "unity-mcp-skill/unity-mcp-orchestrator",
+   "license": "MIT",
+   "sha256_16": "7a1728157072f722",
+   "files": 5
+  }
+ ]
+}

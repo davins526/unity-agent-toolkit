@@ -1,0 +1,22 @@
+platform_toolsets:
+  cli:
+  - browser
+  - clarify
+  - code_execution
+  - computer_use
+  - cronjob
+  - delegation
+  - done_bell
+  - file
+  - kanban
+  - mcp-personal_knowledge
+  - mcp-unity
+  - memory
+  - personal_knowledge
+  - session_search
+  - skills
+  - teammates
+  - terminal
+  - todo
+  - vision
+  - web

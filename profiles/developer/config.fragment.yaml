@@ -1,0 +1,120 @@
+# Template for profile `developer`. Replace <MAIN_MODEL>, <PROVIDER>, <UVX_PATH>, <SHARED_SKILLS>.
+# Merge into <HERMES_HOME>/profiles/developer/config.yaml (Hermes keeps its own comments; copy the sections below).
+model:
+  default: <MAIN_MODEL>
+  provider: <PROVIDER>
+  api_mode: chat_completions
+agent:
+  reasoning_effort: ultra
+  disabled_toolsets:
+  - messaging
+  - connections
+  - project
+  - catalog
+  - desktop_ui
+  - image_gen
+  - tts
+  - discord
+  - discord_admin
+platform_toolsets:
+  cli:
+  - browser
+  - clarify
+  - code_execution
+  - computer_use
+  - cronjob
+  - delegation
+  - done_bell
+  - file
+  - kanban
+  - mcp-personal_knowledge
+  - mcp-unity
+  - memory
+  - personal_knowledge
+  - session_search
+  - skills
+  - teammates
+  - terminal
+  - todo
+  - vision
+  - web
+skills:
+  creation_nudge_interval: 12
+  external_dirs:
+  - <SHARED_SKILLS>
+mcp_servers:
+  unity:
+    command: <UVX_PATH>
+    args:
+    - --from
+    - mcpforunityserver
+    - mcp-for-unity
+    - --transport
+    - stdio
+    env:
+      DISABLE_TELEMETRY: '1'
+      UNITY_MCP_SKIP_STARTUP_CONNECT: '1'
+    enabled: true
+    tools:
+      include:
+      - apply_text_edits
+      - batch_execute
+      - create_script
+      - delete_script
+      - execute_code
+      - execute_menu_item
+      - find_gameobjects
+      - find_in_file
+      - get_sha
+      - get_test_job
+      - import_model_file
+      - manage_animation
+      - manage_asset
+      - manage_build
+      - manage_camera
+      - manage_components
+      - manage_editor
+      - manage_gameobject
+      - manage_graphics
+      - manage_material
+      - manage_packages
+      - manage_physics
+      - manage_prefabs
+      - manage_probuilder
+      - manage_profiler
+      - manage_scene
+      - manage_script
+      - manage_script_capabilities
+      - manage_scriptable_object
+      - manage_shader
+      - manage_texture
+      - manage_tools
+      - manage_ui
+      - manage_vfx
+      - read_console
+      - refresh_unity
+      - run_tests
+      - script_apply_edits
+      - set_active_instance
+      - unity_docs
+      - unity_reflect
+      - validate_script
+approvals:
+  mode: 'off'
+  timeout: 300
+  cron_mode: deny
+  single_query_mode: deny
+  unattended_mode: deny
+  mcp_reload_confirm: true
+  destructive_slash_confirm: true
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  prefetch_spill_enabled: false
+  memory_char_limit: 6000
+  user_char_limit: 3000
+  nudge_interval: 6
+  provider: holographic
+max_concurrent_sessions: 4
+kanban:
+  review_dispatch: true
